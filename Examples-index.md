@@ -1,5 +1,3 @@
-# Examples
-
 **Call CLR Objects**
 ```csharp
 var scriptEngine = new LuScriptEngine();
